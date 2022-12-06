@@ -35,4 +35,5 @@ To determine the operating system on Windows 7, perform the following steps:
 |4|Notice the basic information about your computer. <br><br> ![basic_info_windows_7](https://user-images.githubusercontent.com/62387770/205979675-29ac3d53-c484-4ddb-8fdc-a8e0e3c81e91.png)|
 
 ## Related Information
-[User Guide Sample 1.pdf](https://github.com/ryan-splan/technicalwritingsamples/files/10168763/User.Guide.Sample.1.pdf)
+[Installation Guide Sample.pdf](https://github.com/ryan-splan/technicalwritingsamples/files/10168773/Installation.Guide.Sample.pdf)
+
