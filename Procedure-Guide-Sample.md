@@ -1,10 +1,10 @@
 # Validate Decision and Pricing Edition Numbers
 
 ## Table of Contents
-1. [Overview](_edit#overview)
-1. [Background](_edit#background)
-1. [Access Decision Edition Numbers](_edit#access-decision-edition-numbers)
-1. [Related Information](_edit#related-information)
+1. [Overview](#overview)
+1. [Background](#background)
+1. [Access Decision Edition Numbers](#access-decision-edition-numbers)
+1. [Related Information](#related-information)
 
 ### Overview 
 
