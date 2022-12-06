@@ -1,24 +1,22 @@
-# Procedure Sample
+# Validate Decision and Pricing Edition Numbers
 
-## Validate Decision and Pricing Edition Numbers
+## Table of Contents
+1. [Overview](_edit#overview)
+1. [Background](_edit#background)
+1. [Access Decision Edition Numbers](_edit#access-decision-edition-numbers)
+1. [Related Information](_edit#related-information)
 
-### Table of Contents
-1. [Overview](_new#overview)
-1. [Background](_new#background)
-1. [Access Decision Edition Numbers](_new#access-decision-edition-numbers)
-1. [Related Information](_new#related-information)
-
-#### Overview 
+### Overview 
 
 Analysts validate edition numbers to make sure changes made to the XX strategies are moved into the appropriate environments and are not inadvertently replaced by a different version of the strategy. In addition, they validate after the completion of all the transact calls such as after running all the calls from 1 – 8.
 
-#### Background 
+### Background 
 
 An analyst requires access to the following: <br>
 * Transact Client through Citrix ​(for checking decision numbers).
 * Access to XX Applications Tracker​ (for checking pricing numbers).
 
-#### Access Decision Edition Numbers 
+### Access Decision Edition Numbers 
 
 |**Step**   |**Action**   |
 |:---:|:---|
@@ -27,7 +25,7 @@ An analyst requires access to the following: <br>
 |3|Click the **Transaction** folder. 
 |4|Click the **Transaction_LaunchPad** ​application. 
 
-#### Related Information
+### Related Information
 |**Type of Information**   |**Link**   |
 |:---|:---|
 |Policy|Core Policy: Not Applicable|
