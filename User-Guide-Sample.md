@@ -58,4 +58,5 @@ A **cal set** is an assemblage of a section set for each section within a phase.
 1. A section set in production status CANNOT be edited or demoted by anyone
 
 ## More Sample User Guides
-[User Guide Sample 2.pdf](https://github.com/ryan-splan/technicalwritingsamples/files/10169592/User.Guide.Sample.2.pdf)
+* [User Guide Sample 1.docx](https://github.com/ryan-splan/technicalwritingsamples/files/10169894/User.Guide.Sample.1.docx)
+* [User Guide Sample 2.pdf](https://github.com/ryan-splan/technicalwritingsamples/files/10169592/User.Guide.Sample.2.pdf)
