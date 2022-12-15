@@ -18,6 +18,7 @@ An analyst requires access to the following: <br>
 
 ### Access Decision Edition Numbers 
 
+
 |**Step**   |**Action**   |
 |:---:|:---|
 |1   |Log into **https://portal.example.website.com**​. <br> <br> **Notes:** <br>  1. Use XX ID and current password. <br> 2. Access Citrix.|
