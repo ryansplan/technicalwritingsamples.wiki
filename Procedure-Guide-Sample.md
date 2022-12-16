@@ -1,10 +1,15 @@
 # Validate Decision and Pricing Edition Numbers
 
 ## Table of Contents
+
+<details><summary>Click to expand</summary> <br>
+
 1. [Overview](#overview)
 1. [Background](#background)
 1. [Access Decision Edition Numbers](#access-decision-edition-numbers)
 1. [Related Information](#related-information)
+
+</details>
 
 ### Overview 
 
