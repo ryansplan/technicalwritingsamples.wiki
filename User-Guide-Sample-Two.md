@@ -3,7 +3,7 @@
 
 The Enrollment System (ES) displays a beneficiary's record data. The "Menu Bar" and "Person Search Tabs" provide access to various screens for viewing, updating, adding, and deleting information on ES. 
 
-![es](https://user-images.githubusercontent.com/62387770/208150114-5690ed25-4f63-40c2-8cad-def5a50ad218.png)<br>
+<img src="https://user-images.githubusercontent.com/62387770/208150114-5690ed25-4f63-40c2-8cad-def5a50ad218.png" alt="Enrollment System"> <br>
 Figure: Enrollment System (ES)
 
 <br>
