@@ -3,11 +3,9 @@
 ## Resource
 Weather forecasts predict conditions of our atmosphere for a given location and time. Use the Current OpenWeatherMap API to see the current wind and temperature forecast for Northville, MI.
 
-## Endpoints and Methods
+## Endpoints and Methods   
 
-**GET** |     
-
-    /data/2.5/weather
+    GET /data/2.5/weather
 
 Gets the current weather for zip code 48167 in imperial units.
 
@@ -20,6 +18,8 @@ Gets the current weather for zip code 48167 in imperial units.
 |appid |Your unique API key (you can always find it on your account page under the ["API key" tab](https://home.openweathermap.org/api_keys).|
  
 ## Sample Request
+
+    GET https://api.openweathermap.org/data/2.5/weather?zip=48167&units=imperial&appid=4772d8758387157f571ccc622aa96e4c
 
 ## Sample Response
 ```json
