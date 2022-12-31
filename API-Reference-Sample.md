@@ -75,16 +75,16 @@ Gets the current weather for zip code 48167 in imperial units.
 |**Status Code**  |**Description**   |
 |:---:|:---|
 |200   |Successful|
-|201 | | 
-|202 | |
-|400 | | 
-|401 | |
-|403 | | 
-|404 | |
-|405 | | 
-|409 | |
-|412 | | 
-|413 | |
-|500 | | 
-|501 | |
-|503 | |
+|201 |Created| 
+|202 |Accepted (Request accepted, and queued for execution) |
+|400 |Bad request (Error in Client) | 
+|401 |Authentication failure |
+|403 |Forbidden | 
+|404 |Resource not found |
+|405 |Method not allowed | 
+|409 |Conflict |
+|412 |Precondition failed | 
+|413 |Request Entity Too Large |
+|500 |Internal Server Error (Error in Server) | 
+|501 |Not implemented |
+|503 |Service not available |
