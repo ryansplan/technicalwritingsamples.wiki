@@ -69,3 +69,22 @@ Gets the current weather for zip code 48167 in imperial units.
 }
 
 ```
+
+## Status and Error Codes
+
+|**Status Code**  |**Description**   |
+|:---:|:---|
+|200   |Successful|
+|201 | | 
+|202 | |
+|400 | | 
+|401 | |
+|403 | | 
+|404 | |
+|405 | | 
+|409 | |
+|412 | | 
+|413 | |
+|500 | | 
+|501 | |
+|503 | |
