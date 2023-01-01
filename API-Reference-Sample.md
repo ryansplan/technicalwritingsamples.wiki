@@ -5,7 +5,7 @@ Weather forecasts predict conditions of our atmosphere for a given location and 
 
 ## Endpoints and Methods   
 
-    GET /data/2.5/weather
+    GET api.openweathermap.org
 
 Gets the current weather for zip code 48167 in imperial units.
 
