@@ -17,3 +17,9 @@ Sign up for an account on the “Access Current Weather API” website to get an
 Once you sign up using your email, the API key (APPID) will be sent to you in a confirmation email. Your API keys can always be found on your account page, where you can also generate additional API keys if needed. 
 
 # Authentication
+
+## How to get API keys:
+
+1. Log in to your account after you’ve signed up. 
+1. Click the API Keys tab on your profile.
+1. Click the Generate button on the API Keys profile. You API Key has been generated. Generate as many API keys as you’d like.  You can also name them individually.
