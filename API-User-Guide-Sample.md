@@ -1,6 +1,8 @@
 <details>
 
-<summary> <b> Access Current Weather API Overview (click to expand/collapse) </b> </summary> <br>
+<summary> <b> Introduction  (click to expand/collapse) </b> </summary> <br>
+
+## Access Current Weather API Overview
 
 The Access Current Weather API provides current weather forecast data for your zip code. Data frequently updates every 10-minutes based on global and local weather models, satellites, radars, and a vast network of weather stations.
 
@@ -17,6 +19,8 @@ Access Current Weather API delivers fast weather information necessary for decis
 <details>
 
 <summary> <b> Getting Started (click to expand/collapse) </b> </summary> <br>
+
+## Sign Up for API Key
 
 Sign up for an account on the “Access Current Weather API” website to get an API key. 
 
