@@ -150,3 +150,9 @@ Gets the current weather for zip code 48167 in imperial units.
 }
 
 ```
+
+# API Glossary
+
+|**Term**  |**Definition**   |
+|:---:|:---|
+|API Key   |  .|
