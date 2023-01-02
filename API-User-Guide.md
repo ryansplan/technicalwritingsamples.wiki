@@ -10,8 +10,6 @@ The Access Current Weather API is for users who monitor weather events and make 
 
 # Getting Started
 
-OpenWeather platform is a set of elegant and widely recognizable APIs. Powered by convolutional machine learning solutions, it can deliver all the weather information necessary for decision-making for any location on the globe.
-
 The API key is all you need to call any of our weather APIs. Once you sign up using your email, the API key (APPID) will be sent to you in a confirmation email. Your API keys can always be found on your account page, where you can also generate additional API keys if needed. 
 
 Sign up for an account on the “Access Current Weather API” website to get an API key.  
