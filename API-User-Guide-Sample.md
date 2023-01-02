@@ -78,3 +78,6 @@ Please use your API key in every API request you make. Access Current Weather AP
 |**Limit**  |**Description**   |
 |:---:|:---|
 |60   |60 requests per minute|
+
+# Quick Reference Guide 
+
