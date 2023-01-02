@@ -26,9 +26,9 @@ Once you sign up using your email, a confirmation email is sent to your email. P
 
 Access Current Weather API collects and processes weather data from different sources such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML format.
 
-## Example of API Request URL
+## Example of API Request
 
-### API Request
+### API Request URL
 
     https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}
 
