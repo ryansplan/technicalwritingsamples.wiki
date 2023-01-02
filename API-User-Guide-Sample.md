@@ -8,10 +8,12 @@ Use the Access Current Weather API in a wide range of cases such as business use
 
 The Access Current Weather API is for users who monitor weather events and make decisions based on weather input. The Access Current Weather API provides fast and accurate current weather forecasts for your zip code. 
 
-# Getting Started
-
 Access Current Weather API delivers fast weather information necessary for decision-making for any location on the globe, and the API key is all you need to make API requests for your zip code. 
 
-Sign up for an account on the “Access Current Weather API” website to get an API key. Once you sign up using your email, the API key (APPID) will be sent to you in a confirmation email. Your API keys can always be found on your account page, where you can also generate additional API keys if needed. 
+# Getting Started
+
+Sign up for an account on the “Access Current Weather API” website to get an API key. 
+
+Once you sign up using your email, the API key (APPID) will be sent to you in a confirmation email. Your API keys can always be found on your account page, where you can also generate additional API keys if needed. 
 
 # Authentication
