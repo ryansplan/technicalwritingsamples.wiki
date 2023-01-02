@@ -155,4 +155,4 @@ Gets the current weather for zip code 48167 in imperial units.
 
 |**Term**  |**Definition**   |
 |:---:|:---|
-|API Key   |  .|
+|API Key   |The API key is a long string that includes the request URL or request header. The API key identifies the person making the API request (authenticating you to use the API).|
