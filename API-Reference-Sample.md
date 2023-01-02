@@ -80,7 +80,7 @@ Gets the current weather for zip code 48167 in imperial units.
 |400 |Bad Request (Error in Client) | 
 |401 |Authentication Failure |
 |403 |Forbidden | 
-|404 |Resource Not Found |
+|404 |Not Found |
 |405 |Method Not Allowed | 
 |409 |Conflict |
 |412 |Precondition Failed | 
