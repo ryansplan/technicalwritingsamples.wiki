@@ -42,3 +42,14 @@ Access Current Weather API collects and processes weather data from different so
 ## Example of API Request
 
     https://api.openweathermap.org/data/2.5/weather?zip=48167&units=imperial&appid=4772d8758387157f571ccc622aa96e4c
+
+#### When you exceed the API Request limit
+
+Access Current Weather API counts requests made with all API keys assigned to your account. If you reach the API request limit, in order to avoid service interruption, an automatic notification will be sent to your email, suggesting to switch to a paid subscription plan. If we don’t hear back from you, your API key will be suspended. You will still be able to resume your subscription by contacting our [customer support team](mailto:fakeemail@email.com).
+
+#### Response from API when your account is suspended:
+
+{ "cod": 429,
+"message": "Your account is temporary blocked due to exceeding of requests limitation of your subscription type. 
+Please choose the proper subscription http://openweathermap.org/price"
+}
