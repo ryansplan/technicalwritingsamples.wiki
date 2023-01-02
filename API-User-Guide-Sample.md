@@ -18,7 +18,7 @@ Once you sign up using your email, the API key (APPID) will be sent to you in a 
 
 # Authentication
 
-## How to get API keys
+## How to get API Keys
 
 1. Log in to your account after you’ve signed up. 
 1. Click the **API Keys** tab on your profile.
