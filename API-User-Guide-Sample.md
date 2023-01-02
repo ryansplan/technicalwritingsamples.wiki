@@ -14,7 +14,7 @@ Access Current Weather API delivers fast weather information necessary for decis
 
 Sign up for an account on the “Access Current Weather API” website to get an API key. 
 
-Once you sign up using your email, the API key (APPID) will be sent to you in a confirmation email. Your API keys can always be found on your account page, where you can also generate additional API keys if needed. 
+Once you sign up using your email, a confirmation email is sent to your email. Please confirm your account through your email.  
 
 # Authentication
 
