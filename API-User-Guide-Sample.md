@@ -10,15 +10,17 @@ The Access Current Weather API is for users who monitor weather events and make 
 
 Access Current Weather API delivers fast weather information necessary for decision-making for any location on the globe, and the API key (APPID) is all you need to make API requests for your zip code. 
 
-# Getting Started
+## Getting Started
 
 Sign up for an account on the “Access Current Weather API” website to get an API key. 
 
-Once you sign up using your email, a confirmation email is sent to your email. Please confirm your account through your email.  
+Once you sign up using your email, a confirmation email is sent to your email. Please confirm your account through your email. <br><br> 
 
-# Authentication
+<details>
 
-## How to get API Keys
+<summary> <b> Authentication (click to expand/collapse) </b> </summary>
+
+#### How to get API Keys
 
 1. Log in to your account after you’ve signed up. 
 1. Click the **API Keys** tab on your profile.
@@ -26,20 +28,20 @@ Once you sign up using your email, a confirmation email is sent to your email. P
 
 Access Current Weather API collects and processes weather data from different sources such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML format.
 
-## Example of API Request
+#### Example of API Request
 
-### API Request URL
+###### API Request URL
 
     https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}
 
 
-### Parameters
+###### Parameters
 
 |**Query Parameter**  |**Description**   |
 |:---:|:---|
 |appid |Your unique API key (you can always find it on your account page under the "API key" tab).|
 
-### Example of API Request
+##### Example of API Request
 
     https://api.openweathermap.org/data/2.5/weather?zip=48167&units=imperial&appid=4772d8758387157f571ccc622aa96e4c
 
@@ -60,7 +62,10 @@ Please contact customer support."
 
 ```
 
-It is recommended to make API requests no more than once every 10-minutes for each location by zip code. Access Current Weather API updates once every 10-minutes.
+It is recommended to make API requests no more than once every 10-minutes for each location by zip code. Access Current Weather API updates once every 10-minutes. <br><br>
+
+</details>
+
 
 # Authorization
 
