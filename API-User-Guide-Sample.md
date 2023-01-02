@@ -60,4 +60,4 @@ Please contact customer support."
 
 ```
 
-It is recommended to make API requests no more than once in 10-minutes for each location by zip code. Access Current Weather API updates once ever 10-minutes.
+It is recommended to make API requests no more than once every 10-minutes for each location by zip code. Access Current Weather API updates once every 10-minutes.
