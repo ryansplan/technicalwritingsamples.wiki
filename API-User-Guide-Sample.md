@@ -1,8 +1,8 @@
 <details>
 
-<summary> <b> Introduction  (click to expand/collapse) </b> </summary> <br>
+<summary> <b> Introduction  (click to expand/collapse) </b> </summary> 
 
-## Access Current Weather API Overview
+### Access Current Weather API Overview
 
 The Access Current Weather API provides current weather forecast data for your zip code. Data frequently updates every 10-minutes based on global and local weather models, satellites, radars, and a vast network of weather stations.
 
@@ -18,9 +18,9 @@ Access Current Weather API delivers fast weather information necessary for decis
 
 <details>
 
-<summary> <b> Getting Started (click to expand/collapse) </b> </summary> <br>
+<summary> <b> Getting Started (click to expand/collapse) </b> </summary> 
 
-## Sign Up for API Key
+### Sign Up for API Key
 
 Sign up for an account on the “Access Current Weather API” website to get an API key. 
 
@@ -32,7 +32,7 @@ Once you sign up using your email, a confirmation email is sent to your email. P
 
 <summary> <b> Authentication (click to expand/collapse) </b> </summary>
 
-#### How to get API Keys
+### How to get API Keys
 
 1. Log in to your account after you’ve signed up. 
 1. Click the **API Keys** tab on your profile.
@@ -40,28 +40,28 @@ Once you sign up using your email, a confirmation email is sent to your email. P
 
 Access Current Weather API collects and processes weather data from different sources such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML format.
 
-#### Example of API Request
+### Example of API Request
 
-###### API Request URL
+#### API Request URL
 
     https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}
 
 
-###### Parameters
+#### Parameters
 
 |**Query Parameter**  |**Description**   |
 |:---:|:---|
 |appid |Your unique API key (you can always find it on your account page under the "API key" tab).|
 
-##### Example of API Request
+#### Example of API Request
 
     https://api.openweathermap.org/data/2.5/weather?zip=48167&units=imperial&appid=4772d8758387157f571ccc622aa96e4c
 
-#### When you exceed the API Request limit
+### When you exceed the API Request limit
 
 Access Current Weather API counts requests made with all API keys assigned to your account. If you reach the API request limit, in order to avoid service interruption, an automatic notification will be sent to your email, suggesting to switch to a paid subscription plan. If we don’t hear back from you, your API key will be suspended. You will still be able to resume your subscription by contacting our [customer support team](mailto:fakeemail@email.com).
 
-#### Response from API when your account is suspended:
+### Response from API when your account is suspended:
 
 ```json
 {
@@ -111,16 +111,16 @@ Please use your API key in every API request you make. Access Current Weather AP
 
 <summary> <b> Quick Reference Guide (click to expand/collapse) </b> </summary> 
 
-#### Resource
+### Resource
 Weather forecasts predict conditions of our atmosphere for a given location and time. Use the Current OpenWeatherMap API to see the current wind and temperature forecast for Northville, MI.
 
-#### Endpoints and Methods   
+### Endpoints and Methods   
 
     GET /weather
 
 Gets the current weather for zip code 48167 in imperial units.
 
-#### Parameters
+### Parameters
 
 |**Query Parameter**  |**Description**   |
 |:---:|:---|
@@ -128,11 +128,11 @@ Gets the current weather for zip code 48167 in imperial units.
 |units |Units of measurement. <br> “standard”, “metric”, and “imperial” units are available.| 
 |appid |Your unique API key (you can always find it on your account page under the ["API key" tab](https://home.openweathermap.org/api_keys).|
  
-#### Sample Request
+### Sample Request
 
     GET https://api.openweathermap.org/data/2.5/weather?zip=48167&units=imperial&appid=4772d8758387157f571ccc622aa96e4c
 
-#### Sample Response
+### Sample Response
 ```json
 {
     "coord": {
