@@ -39,7 +39,7 @@ Access Current Weather API collects and processes weather data from different so
 |:---:|:---|
 |appid |Your unique API key (you can always find it on your account page under the "API key" tab).|
 
-## Example of API Request
+### Example of API Request
 
     https://api.openweathermap.org/data/2.5/weather?zip=48167&units=imperial&appid=4772d8758387157f571ccc622aa96e4c
 
