@@ -37,4 +37,4 @@ Access Current Weather API collects and processes weather data from different so
 
 |**Query Parameter**  |**Description**   |
 |:---:|:---|
-|appid |Your unique API key (you can always find it on your account page under the ["API key" tab](https://home.openweathermap.org/api_keys).|
+|appid |Your unique API key (you can always find it on your account page under the "API key" tab.|
