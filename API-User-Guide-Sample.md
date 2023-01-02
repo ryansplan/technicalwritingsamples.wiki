@@ -53,7 +53,7 @@ Access Current Weather API counts requests made with all API keys assigned to yo
 {
 
 "cod": 429,
-"message": "Your account is temporary suspended due to exceeding of request limitation. 
+"message": "Your account is temporarily suspended due to exceeding of request limitation (no more than 60). 
 Please contact customer support."
     
 }
