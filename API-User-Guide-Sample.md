@@ -65,3 +65,5 @@ It is recommended to make API requests no more than once every 10-minutes for ea
 # Authorization
 
 Please use your API key in every API request you make. Access Current Weather API processes API requests only with an API key included. API keys are found on your profile under the "API Key" tab.
+
+# Status and Error Codes
