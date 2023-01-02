@@ -66,25 +66,38 @@ It is recommended to make API requests no more than once every 10-minutes for ea
 
 </details>
 
+<details>
 
-# Authorization
-
+<summary> <b> Authorization (click to expand/collapse) </b> </summary> <br>
 Please use your API key in every API request you make. Access Current Weather API processes API requests only with an API key included. API keys are found on your profile under the "API Key" tab.
 
-# Status and Error Codes
+</details>
+
+<details>
+
+<summary> <b> Status and Error Codes (click to expand/collapse) </b> </summary> <br>
 
 |**Status Code**  |**Description**   |
 |:---:|:---|
 |200   |Successful|
 |404 |Not Found |
 
-# Rate Limiting and Threshold
+</details>
+
+<details>
+
+<summary> <b> Rate Limiting and Threshold (click to expand/collapse) </b> </summary> <br>
 
 |**Limit**  |**Description**   |
 |:---:|:---|
 |60   |60 requests per minute|
 
-# Quick Reference Guide 
+</details>
+
+
+<details>
+
+<summary> <b> Quick Reference Guide (click to expand/collapse) </b> </summary> <br>
 
 ## Resource
 Weather forecasts predict conditions of our atmosphere for a given location and time. Use the Current OpenWeatherMap API to see the current wind and temperature forecast for Northville, MI.
@@ -156,8 +169,13 @@ Gets the current weather for zip code 48167 in imperial units.
 
 ```
 
-# API Glossary
+</details>
 
+<details>
+
+<summary> <b> API Glossary (click to expand/collapse) </b> </summary> <br>
 |**Term**  |**Definition**   |
 |:---:|:---|
 |API Key |The API key is a long string that includes the request URL or request header. The API key identifies the person making the API request (authenticating you to use the API).|
+
+</details>
