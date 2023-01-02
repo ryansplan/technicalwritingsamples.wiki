@@ -105,7 +105,7 @@ Please use your API key in every API request you make. Access Current Weather AP
 
 <details>
 
-<summary> <b> Quick Reference Guide (click to expand/collapse) </b> </summary> <br>
+<summary> <b> Quick Reference Guide (click to expand/collapse) </b> </summary> 
 
 #### Resource
 Weather forecasts predict conditions of our atmosphere for a given location and time. Use the Current OpenWeatherMap API to see the current wind and temperature forecast for Northville, MI.
