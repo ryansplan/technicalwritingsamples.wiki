@@ -31,3 +31,10 @@ Access Current Weather API collects and processes weather data from different so
 ### API Request
 
     https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}
+
+
+## Parameters
+
+|**Query Parameter**  |**Description**   |
+|:---:|:---|
+|appid |Your unique API key (you can always find it on your account page under the ["API key" tab](https://home.openweathermap.org/api_keys).|
