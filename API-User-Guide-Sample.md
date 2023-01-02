@@ -92,7 +92,9 @@ Please use your API key in every API request you make. Access Current Weather AP
 |**Status Code**  |**Description**   |
 |:---:|:---|
 |200   |Successful|
-|404 |Not Found |
+|404 |Not Found | 
+
+<br>
 
 </details>
 
@@ -104,10 +106,9 @@ Please use your API key in every API request you make. Access Current Weather AP
 |:---:|:---|
 |60   |60 requests per minute|
 
-<br><br> 
+<br>
 
 </details>
-
 
 <details>
 
@@ -182,6 +183,7 @@ Gets the current weather for zip code 48167 in imperial units.
 }
 
 ```
+<br>
 
 </details>
 
