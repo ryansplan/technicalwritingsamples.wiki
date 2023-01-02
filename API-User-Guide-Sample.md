@@ -28,4 +28,6 @@ Access Current Weather API collects and processes weather data from different so
 
 ## Example of API Request URL
 
+### API Request
+
     https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}
