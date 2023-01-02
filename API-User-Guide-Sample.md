@@ -12,9 +12,15 @@ Access Current Weather API delivers fast weather information necessary for decis
 
 ## Getting Started
 
+<details>
+
+<summary> <b> Getting Started (click to expand/collapse) </b> </summary> <br>
+
 Sign up for an account on the “Access Current Weather API” website to get an API key. 
 
 Once you sign up using your email, a confirmation email is sent to your email. Please confirm your account through your email. <br><br> 
+
+</details>
 
 <details>
 
@@ -99,16 +105,16 @@ Please use your API key in every API request you make. Access Current Weather AP
 
 <summary> <b> Quick Reference Guide (click to expand/collapse) </b> </summary> <br>
 
-## Resource
+#### Resource
 Weather forecasts predict conditions of our atmosphere for a given location and time. Use the Current OpenWeatherMap API to see the current wind and temperature forecast for Northville, MI.
 
-## Endpoints and Methods   
+#### Endpoints and Methods   
 
     GET /weather
 
 Gets the current weather for zip code 48167 in imperial units.
 
-## Parameters
+#### Parameters
 
 |**Query Parameter**  |**Description**   |
 |:---:|:---|
@@ -116,11 +122,11 @@ Gets the current weather for zip code 48167 in imperial units.
 |units |Units of measurement. <br> “standard”, “metric”, and “imperial” units are available.| 
 |appid |Your unique API key (you can always find it on your account page under the ["API key" tab](https://home.openweathermap.org/api_keys).|
  
-## Sample Request
+#### Sample Request
 
     GET https://api.openweathermap.org/data/2.5/weather?zip=48167&units=imperial&appid=4772d8758387157f571ccc622aa96e4c
 
-## Sample Response
+#### Sample Response
 ```json
 {
     "coord": {
