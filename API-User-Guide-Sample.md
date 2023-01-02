@@ -72,3 +72,9 @@ Please use your API key in every API request you make. Access Current Weather AP
 |:---:|:---|
 |200   |Successful|
 |404 |Not Found |
+
+# Rate Limiting and Threshold
+
+|**Limit**  |**Description**   |
+|:---:|:---|
+|60   |60 requests per minute|
