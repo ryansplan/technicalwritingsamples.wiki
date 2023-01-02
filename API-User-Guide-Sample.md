@@ -22,4 +22,4 @@ Once you sign up using your email, a confirmation email is sent to your email. P
 
 1. Log in to your account after you’ve signed up. 
 1. Click the **API Keys** tab on your profile.
-1. Click the **Generate** button on the "API Keys" profile. You API Key generates. Generate as many API keys as you’d like. You can also name them individually.
+1. Click the **Generate** button on the "API Keys" profile. You API key generates. Generate as many API keys as you’d like. You can also name them individually.
