@@ -49,7 +49,13 @@ Access Current Weather API counts requests made with all API keys assigned to yo
 
 #### Response from API when your account is suspended:
 
-{ "cod": 429,
+```json
+{
+
+"cod": 429,
 "message": "Your account is temporary blocked due to exceeding of requests limitation of your subscription type. 
 Please choose the proper subscription"
+    
 }
+
+```
