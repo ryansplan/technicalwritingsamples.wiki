@@ -89,6 +89,8 @@ Please use your API key in every API request you make. Access Current Weather AP
 
 <summary> <b> Status and Error Codes (click to expand/collapse) </b> </summary> <br>
 
+The status and error codes, which refer to a code number in the response header that indicates the general classification of the response for the Access Current Weather API, include the following: 
+
 |**Status Code**  |**Description**   |
 |:---:|:---|
 |200   |Successful|
