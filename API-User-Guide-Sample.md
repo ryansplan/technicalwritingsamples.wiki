@@ -35,7 +35,7 @@ Access Current Weather API delivers fast weather information necessary for decis
 
 ### How to get API Keys
 
-1. Log in to your account after you’ve signed up. 
+1. Log in to your account. 
 1. Click the **API Keys** tab on your profile.
 1. Click the **Generate** button on the "API Keys" profile. You API key generates. Generate as many API keys as you’d like. You can also name them individually.
 
