@@ -22,9 +22,10 @@ Access Current Weather API delivers fast weather information necessary for decis
 
 ### Sign Up for API Key
 
-Sign up for an account on the “Access Current Weather API” website to get an API key. 
-
-Once you sign up using your email, a confirmation email is sent to your email. Please confirm your account through your email. <br><br> 
+1. Sign up for an account on the “Access Current Weather API” website to get an API key. Once you sign up using your email, a confirmation email is sent to your email.
+1. Confirm your account through your email. 
+1. Proceed to the **Authentication** section. 
+1. Generate an API key. <br><br> 
 
 </details>
 
