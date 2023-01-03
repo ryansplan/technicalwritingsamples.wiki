@@ -102,9 +102,11 @@ Please use your API key in every API request you make. Access Current Weather AP
 
 <summary> <b> Rate Limiting and Threshold (click to expand/collapse) </b> </summary> <br>
 
+The rate limit you can call the weather endpoint for your zip code is 60 calls per minute.
+
 |**Limit**  |**Description**   |
 |:---:|:---|
-|60   |60 requests per minute|
+|60   |60 calls per minute|
 
 <br>
 
