@@ -138,7 +138,7 @@ The fully assembled code for the CurrentWeather API displays as follows:
 |**Type of Information**   |**Link**   |
 |:---|:---|
 |API Reference|[API Reference](https://github.com/ryansplan/technicalwritingsamples/wiki/API-Reference-Sample) |
-|API Conceptual Guide|[ProcedureExample 1.pdf](https://github.com/ryan-splan/technicalwritingsamples/files/10168156/ProcedureExample.1.pdf)|
+|API Conceptual Guide|[API Conceptual Guide](https://github.com/ryansplan/technicalwritingsamples/wiki/API-User-Guide-Sample) |
 |Other Resources|Not Applicable|
 
 Back to [Top](_new#validate-decision-and-pricing-edition-numbers). 
