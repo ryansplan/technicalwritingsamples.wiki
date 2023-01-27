@@ -66,7 +66,7 @@ Sometimes a darkened map, or 'negative' Street View image, watermarked with the 
 <details>
 
 <summary> <b> Are you using an API key?  (click to expand/collapse) </b> </summary> 
-
+<br>
 Check if you are using an API key: <br><br>
 Your API key will be found here: (appid={API KEY} <br><br>
 Example:<br><br>
@@ -77,7 +77,7 @@ Example:<br><br>
 <details>
 
 <summary> <b> No, I am not using an API key (click to expand/collapse) </b> </summary> 
-
+<br>
 1. Log in to your account.
 1. Click the API Keys tab on your profile.
 1. Click the Generate button on the "API Keys" profile. You API key generates. Generate as many API keys as you’d like. You can also name them individually.
