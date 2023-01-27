@@ -84,6 +84,46 @@ Example:<br><br>
 
 </details>
 
+## Conclusion
+The fully assembled code for the CurrentWeather API displays as follows:
+
+### Fully Assembled Code
+
+```html
+        <!DOCTYPE html>
+	<html lang="en">
+	<head>
+	  <meta charset="UTF-8">
+	  <title>CurrentWeather</title>
+	  <style>
+	    html, body{
+	      width: 100%;
+	      height: 100%;
+	      margin: 0;
+	      padding: 0;
+	    }
+	    #map {
+	      width: 100%;
+	      height: 100%;
+	    }
+	    .gm-style-iw {
+	      text-align: center;
+	    }
+	  </style>
+	  <script type="text/javascript" src="https://maps.googleapis.com/maps/api/js">
+	</script>
+	    
+	// This is just a sample
+	
+	</head>
+	
+	<body>
+
+	<div id="map-canvas"></div>
+
+	</body>
+	</html>
 
 
 
+ ```
