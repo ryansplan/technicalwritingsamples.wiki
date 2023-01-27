@@ -78,11 +78,13 @@ Example:<br><br>
 
 <summary> <b> No, I am not using an API key (click to expand/collapse) </b> </summary> 
 <br>
+
 1. Log in to your account.
 1. Click the API Keys tab on your profile.
 1. Click the Generate button on the "API Keys" profile. You API key generates. Generate as many API keys as you’d like. You can also name them individually.
 
 </details>
+<br>
 
 If your map is not working:
 * Look for typos in the JavaScript language.
