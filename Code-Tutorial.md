@@ -21,13 +21,32 @@ Developers should be familiar with API keys, Google Maps, and JavaScript.
 Perform the following steps to a create a map in JavaScript. 
 
 |**Step**   |**Action**   |
-|:---:|:---|
-|1   | Declare the application as HTML5 using the <!DOCTYPE html> declaration. <br><br> Declare a true DOCTYPE within your web application. Example here using the simple HTML5 DOCTYPE shown below:<br> <!DOCTYPE html> <br>Browsers render content declared with DOCTYPE in "standards mode" which means that your application should be more cross-browser compliant.<br> The DOCTYPE is also designed to degrade gracefully; browsers that don't understand it will ignore it, and use "quirks mode" to display their content. |
-|2   | 
-|
+|:---|:---|
+|1   | Declare the application as HTML5 using the <!DOCTYPE html> declaration. <br><br> Declare a true DOCTYPE within your web application. Example here using the simple HTML5 DOCTYPE shown below: <br><br> `<!DOCTYPE html>` <br> <br>Browsers render content declared with DOCTYPE in "standards mode" which means that your application should be more cross-browser compliant.<br> The DOCTYPE is also designed to degrade gracefully; browsers that don't understand it will ignore it, and use "quirks mode" to display their content. |
+|2   | Add the following CSS <style>: <br>
+  <style>
+	    html, body{
+	      width: 100%;
+	      height: 100%;
+	      margin: 0;
+	      padding: 0;
+	    }
+	    #map {
+	      width: 100%;
+	      height: 100%;
+	    }
+	    .gm-style-iw {
+	      text-align: center;
+	    }
+	  </style> |
+
+
+
+
 |3   | 
 |
 |4   | 
 |
 |5   | 
 |
+
