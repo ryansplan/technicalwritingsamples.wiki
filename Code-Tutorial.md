@@ -20,11 +20,11 @@ Developers should be familiar with API keys, Google Maps, and JavaScript.
 ## Steps and Examples
 Perform the following steps to a create a map in JavaScript. 
 
-|**Step**   |**Action**   |
-|:---|:---|
-|1   | Declare the application as HTML5 using the <!DOCTYPE html> declaration. <br><br> Declare a true DOCTYPE within your web application. Example here using the simple HTML5 DOCTYPE shown below: <br><br> `<!DOCTYPE html>` <br> <br>Browsers render content declared with DOCTYPE in "standards mode" which means that your application should be more cross-browser compliant.<br> The DOCTYPE is also designed to degrade gracefully; browsers that don't understand it will ignore it, and use "quirks mode" to display their content. |
-|2   | Add the following CSS <style>: <br>
-  <style>
+1. Declare the application as HTML5 using the <!DOCTYPE html> declaration. <br><br> Declare a true DOCTYPE within your web application. Example here using the simple HTML5 DOCTYPE shown below: <br><br> `<!DOCTYPE html>` <br> <br>Browsers render content declared with DOCTYPE in "standards mode" which means that your application should be more cross-browser compliant.<br> The DOCTYPE is also designed to degrade gracefully; browsers that don't understand it will ignore it, and use "quirks mode" to display their content. |
+
+2. Add the following CSS <style>: 
+```css
+        <style>
 	    html, body{
 	      width: 100%;
 	      height: 100%;
@@ -38,15 +38,21 @@ Perform the following steps to a create a map in JavaScript.
 	    .gm-style-iw {
 	      text-align: center;
 	    }
-	  </style> |
-
+	 </style> 
+ ```
+The above CSS declaration indicates that the map container `<div>` (with id map) takes up 100% of the height of the HTML body. You must declare those same percentages in the `<body>` and `<html>` as well.<br><br>Note: Some CSS works within quirks mode is not valid in standards mode. In specific, all percentage-based sizes must inherit from parent block elements, and if any of those ancestors fail to specify a size, they are assumed to be sized at 0 x 0 pixels.
 
 
 
 |3   | 
 |
+
+
+
 |4   | 
 |
+
+
 |5   | 
 |
 
