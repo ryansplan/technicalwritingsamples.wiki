@@ -60,4 +60,18 @@ The CurrentWeather JavaScript API uses a script tag, which can be added inline i
 Inline Loading example:<br><br>
 	`<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js"></script>`
 
+### Troubleshooting 
+Sometimes a darkened map, or 'negative' Street View image, watermarked with the text "for development purposes only", displays. This behavior typically indicates issues with the API key. In All requests must include a valid API key. The following flow will help troubleshoot API key issues:
+
+Are you using an API key?
+
+I'm not sure. How can I check if I am using an API key?
+Your API key will be found here: (appid={API KEY}
+Example:
+https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}
+
+No, I am not using an API key.
+1. Log in to your account.
+1. Click the API Keys tab on your profile.
+1. Click the Generate button on the "API Keys" profile. You API key generates. Generate as many API keys as you’d like. You can also name them individually.
 
