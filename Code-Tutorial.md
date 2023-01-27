@@ -16,3 +16,12 @@ This tutorial is for developers familiar with JavaScript programming and object-
 
 ## Prerequisites
 Developers should be familiar with API keys, Google Maps, and JavaScript.
+
+## Steps and Examples
+
+|**Step**   |**Action**   |
+|:---:|:---|
+|1   |Log into **https://portal.example.website.com**​. <br> <br> **Notes:** <br>  1. Use XX ID and current password. <br> 2. Access Citrix.|
+|2|Click the **XX_XX** folder. 
+|3|Click the **Transaction** folder. 
+|4|Click the **Transaction_LaunchPad** ​application. 
