@@ -65,9 +65,9 @@ Sometimes a darkened map, or 'negative' Street View image, watermarked with the 
 
 Are you using an API key?
 
-I'm not sure. How can I check if I am using an API key?
-Your API key will be found here: (appid={API KEY}
-Example:
+Check if you are using an API key: <br><br>
+Your API key will be found here: (appid={API KEY} <br><br>
+Example:<br><br>
 `https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}`
 
 No, I am not using an API key.
