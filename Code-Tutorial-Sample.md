@@ -63,7 +63,9 @@ Inline Loading example:<br><br>
 ### Troubleshooting 
 Sometimes a darkened map, or 'negative' Street View image, watermarked with the text "for development purposes only", displays. This behavior typically indicates issues with the API key. In All requests must include a valid API key. The following flow will help troubleshoot API key issues:
 
-Are you using an API key?
+<details>
+
+<summary> <b> Are you using an API key?  (click to expand/collapse) </b> </summary> 
 
 Check if you are using an API key: <br><br>
 Your API key will be found here: (appid={API KEY} <br><br>
