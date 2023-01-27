@@ -20,7 +20,7 @@ Developers should be familiar with API keys, Google Maps, and JavaScript.
 ## Steps and Examples
 Perform the following steps to a create a map in JavaScript. 
 
-1. Declare the application as HTML5 using the <!DOCTYPE html> declaration. <br><br> Declare a true DOCTYPE within your web application. Example here using the simple HTML5 DOCTYPE shown below: <br><br> `<!DOCTYPE html>` <br> <br>Browsers render content declared with DOCTYPE in "standards mode" which means that your application should be more cross-browser compliant.<br> The DOCTYPE is also designed to degrade gracefully; browsers that don't understand it will ignore it, and use "quirks mode" to display their content. |
+1. Declare a true DOCTYPE within your web application. Example here using the simple HTML5 DOCTYPE shown below: <br><br> `<!DOCTYPE html>` <br> <br>Browsers render content declared with DOCTYPE in "standards mode" which means that your application should be more cross-browser compliant.<br> The DOCTYPE is also designed to degrade gracefully; browsers that don't understand it will ignore it, and use "quirks mode" to display their content. |
 
 2. Add the following CSS <style>: 
 ```css
@@ -45,7 +45,11 @@ The above CSS declaration indicates that the map container `<div>` (with id map)
 > 📝 **Note:** Some CSS works within quirks mode is not valid in standards mode. In specific, all percentage-based sizes must inherit from parent block elements, and if any of those ancestors fail to specify a size, they are assumed to be sized at 0 x 0 pixels.
 <br>
 
-3.  
+3. Create a div element named "map" to hold the map. <br><br> For the map to display on a web page, we must reserve a spot for it. Commonly, we do this by creating a named div element and obtaining a reference to this element in the browser's document object model (DOM). <br><br>
+Div example:
+
+	`<div id="map"></div>`
+
 
 
 
