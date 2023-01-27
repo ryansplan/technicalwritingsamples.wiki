@@ -18,10 +18,16 @@ This tutorial is for developers familiar with JavaScript programming and object-
 Developers should be familiar with API keys, Google Maps, and JavaScript.
 
 ## Steps and Examples
+Perform the following steps to a create a map in JavaScript. 
 
 |**Step**   |**Action**   |
 |:---:|:---|
-|1   |Log into **https://portal.example.website.com**​. <br> <br> **Notes:** <br>  1. Use XX ID and current password. <br> 2. Access Citrix.|
-|2|Click the **XX_XX** folder. 
-|3|Click the **Transaction** folder. 
-|4|Click the **Transaction_LaunchPad** ​application. 
+|1   | Declare the application as HTML5 using the <!DOCTYPE html> declaration. <br><br> Declare a true DOCTYPE within your web application. Example here using the simple HTML5 DOCTYPE shown below: <!DOCTYPE html> Browsers render content declared with DOCTYPE in "standards mode" which means that your application should be more cross-browser compliant. The DOCTYPE is also designed to degrade gracefully; browsers that don't understand it will ignore it, and use "quirks mode" to display their content. |
+|2   | 
+|
+|3   | 
+|
+|4   | 
+|
+|5   | 
+|
