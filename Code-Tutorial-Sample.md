@@ -132,6 +132,14 @@ The fully assembled code for the CurrentWeather API displays as follows:
 	</body>
 	</html>
 
-
-
  ```
+
+## Related Information
+|**Type of Information**   |**Link**   |
+|:---|:---|
+|Policy|Core Policy: Not Applicable|
+|Standard|Not Applicable|
+|Procedure|[ProcedureExample 1.pdf](https://github.com/ryan-splan/technicalwritingsamples/files/10168156/ProcedureExample.1.pdf)
+|Other Resources|Not Applicable|
+
+Back to [Top](_new#validate-decision-and-pricing-edition-numbers). 
