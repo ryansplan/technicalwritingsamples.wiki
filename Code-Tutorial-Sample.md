@@ -72,8 +72,18 @@ Your API key will be found here: (appid={API KEY} <br><br>
 Example:<br><br>
 `https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}`
 
-No, I am not using an API key.
+</details>
+
+<details>
+
+<summary> <b> No, I am not using an API key (click to expand/collapse) </b> </summary> 
+
 1. Log in to your account.
 1. Click the API Keys tab on your profile.
 1. Click the Generate button on the "API Keys" profile. You API key generates. Generate as many API keys as you’d like. You can also name them individually.
+
+</details>
+
+
+
 
