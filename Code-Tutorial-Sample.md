@@ -68,7 +68,7 @@ Are you using an API key?
 I'm not sure. How can I check if I am using an API key?
 Your API key will be found here: (appid={API KEY}
 Example:
-https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}
+`https://api.openweathermap.org/data/2.5/weather?zip={ZIPCODE}&units=imperial&appid={API KEY}`
 
 No, I am not using an API key.
 1. Log in to your account.
