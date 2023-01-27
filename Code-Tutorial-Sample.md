@@ -137,7 +137,7 @@ The fully assembled code for the CurrentWeather API displays as follows:
 ## Related Information
 |**Type of Information**   |**Link**   |
 |:---|:---|
-|API Reference|[ProcedureExample 1.pdf](https://github.com/ryan-splan/technicalwritingsamples/files/10168156/ProcedureExample.1.pdf) |
+|API Reference|[API Reference](https://github.com/ryansplan/technicalwritingsamples/wiki/API-Reference-Sample) |
 |API Conceptual Guide|[ProcedureExample 1.pdf](https://github.com/ryan-splan/technicalwritingsamples/files/10168156/ProcedureExample.1.pdf)|
 |Other Resources|Not Applicable|
 
