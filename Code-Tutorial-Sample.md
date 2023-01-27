@@ -84,6 +84,12 @@ Example:<br><br>
 
 </details>
 
+If your map is not working:
+* Look for typos in the JavaScript language.
+* Declare a div element in which the map will appear on the screen.
+* Ensure the div element for the map has a height. By default, div elements are created with a height of 0, and are therefore invisible.
+
+
 ## Conclusion
 The fully assembled code for the CurrentWeather API displays as follows:
 
