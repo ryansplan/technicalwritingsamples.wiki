@@ -40,19 +40,17 @@ Perform the following steps to a create a map in JavaScript.
 	    }
 	 </style> 
  ```
-The above CSS declaration indicates that the map container `<div>` (with id map) takes up 100% of the height of the HTML body. You must declare those same percentages in the `<body>` and `<html>` as well.<br><br>Note: Some CSS works within quirks mode is not valid in standards mode. In specific, all percentage-based sizes must inherit from parent block elements, and if any of those ancestors fail to specify a size, they are assumed to be sized at 0 x 0 pixels.
+The above CSS declaration indicates that the map container `<div>` (with id map) takes up 100% of the height of the HTML body. You must declare those same percentages in the `<body>` and `<html>` as well.<br>
+
+> 📝 **Note:** Some CSS works within quirks mode is not valid in standards mode. In specific, all percentage-based sizes must inherit from parent block elements, and if any of those ancestors fail to specify a size, they are assumed to be sized at 0 x 0 pixels.
+<br>
+
+3.  
 
 
 
-|3   | 
-|
+4. 
 
 
-
-|4   | 
-|
-
-
-|5   | 
-|
+5. 
 
