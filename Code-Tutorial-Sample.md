@@ -140,5 +140,3 @@ The fully assembled code for the CurrentWeather JavaScript API displays as follo
 |API Reference|[API Reference](https://github.com/ryansplan/technicalwritingsamples/wiki/API-Reference-Sample) |
 |API Conceptual Guide|[API Conceptual Guide](https://github.com/ryansplan/technicalwritingsamples/wiki/API-User-Guide-Sample) |
 |Other Resources|Not Applicable|
-
-Back to [Top](_new#validate-decision-and-pricing-edition-numbers). 
