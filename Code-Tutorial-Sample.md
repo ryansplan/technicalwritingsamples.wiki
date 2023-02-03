@@ -1,5 +1,5 @@
 ## Tutorial Overview
-JavaScript API customizes maps with JavaScript API so the map can display on your own web pages and mobile devices. 
+CurrentWeather JavaScript API customizes maps with JavaScript API so the map can display on your own web pages and mobile devices. 
 You can quickly start exploring and developing personalized maps with the CurrentWeather JavaScript API.  
 
 The Current Weather JavaScript API features four map types: 
@@ -93,7 +93,7 @@ If your map is not working:
 
 
 ## Conclusion
-The fully assembled code for the CurrentWeather API displays as follows:
+The fully assembled code for the CurrentWeather JavaScript API displays as follows:
 
 ### Fully Assembled Code
 
