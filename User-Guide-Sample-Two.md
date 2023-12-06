@@ -11,7 +11,22 @@ Figure: Enrollment System (ES)
 <details>
 
 <summary> <b> Menu Bar (click to expand/collapse) </b> </summary> <br>
-Menu Bar is where utility buttons for ES are located. From the Menu Bar, users view Worklists, perform Veteran Merges, perform Health Level 7 (HL7), Community Care Network (CCN), Third-Party Administrator (TPA) and Military Service Data Sharing (MSDS) Message Searches,  Load Registries, do an Undeliverable Mail Search, Generate/View Reports, Reference Thresholds/Enrollment Group Threshold (EGT) Settings, view Veterans Online Application (VOA) Re-submissions, Search and Add a New Person, and perform general Administrative functions such as enable or disable Veterans Community Care Eligibility (VCE) parameters. <br><br>
+The Menu Bar in the ES interface houses various utility buttons. These allow users to:
+
+* View Worklists
+* Perform Veteran Merges
+* Handle Health Level 7 (HL7) tasks
+* Access Community Care Network (CCN) functions
+* Manage Third-Party Administrator (TPA) operations
+* Conduct Military Service Data Sharing (MSDS) Message Searches
+* Load Registries
+* Search for Undeliverable Mail
+* Generate and View Reports
+* Set Reference Thresholds and Enrollment Group Threshold (EGT) Settings
+* Re-submit Veterans Online Application (VOA)
+* Search for and Add New Persons
+* Perform general Administrative functions, such as enabling or disabling Veterans Community Care Eligibility (VCE) parameters. 
+<br><br>
 
 <img src="https://user-images.githubusercontent.com/62387770/208142439-5163f335-c2fe-4751-a433-519ece11e498.png" alt="Menu Bar"> <br>
 Figure: Menu Bar
