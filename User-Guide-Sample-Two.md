@@ -48,7 +48,7 @@ Figure: Summary with a Sensitive Record
 <details>
 
 <summary> <b> Person Search Tabs (click to expand/collapse) </b> </summary> <br>
-Person Search Tabs are the area of the screen where the user may access the various kinds of information on record for the beneficiary to aid in determining his or her eligibility for enrollment in the VA healthcare system.
+Person Search Tabs are located on a specific area of the screen. These tabs allow users to access various kinds of information recorded for the beneficiary. This information is essential for determining their eligibility for enrollment in the VA healthcare system.
  <br><br>
 
 <img src="https://user-images.githubusercontent.com/62387770/208144603-28355e76-7676-4ccd-87bd-be5d3015888e.png" alt="Person Search Tabs "><br>
