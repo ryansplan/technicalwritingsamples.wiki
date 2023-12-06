@@ -36,9 +36,10 @@ Figure: Menu Bar
 <details>
 
 <summary> <b> Summary (click to expand/collapse) </b> </summary> <br>
-The Summary displays the Beneficiary's Name, social security number (SSN), date of birth (DOB), date of death (DOD), Enrollment Status, Member ID (if available), and any other important information such as Open Work Items, Pending Merges, Sensitive Records, etc..<br><br> 
+The Summary displays the Beneficiary's Name, Social Security Number (SSN), Date of Birth (DOB), Date of Death (DOD), Enrollment Status, Member ID (if available), and any other important information such as Open Work Items, Pending Merges, and Sensitive Records.
+<br><br>
 
-Sensitive Record information, if disclosed to the individual, may have serious adverse effects on the individual's mental or physical health. Such information may require explanation or interpretation by an intermediary or assistance in the information's acceptance and assimilation in order to preclude adverse impacts on the individual's mental or physical health. <br><br>
+Disclosing Sensitive Record information to the individual may have serious adverse effects on their mental or physical health. This type of information often requires explanation or interpretation by an intermediary. Assistance in understanding and assimilating this information is crucial to prevent negative impacts on the individual's mental or physical well-being. <br><br>
 <img src="https://user-images.githubusercontent.com/62387770/208144135-b7021cc1-0c82-4599-9021-dde1c366b6d3.png" alt="Summary with a Sensitive Record"><br>
 Figure: Summary with a Sensitive Record
 
