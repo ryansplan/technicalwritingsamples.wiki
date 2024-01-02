@@ -1,3 +1,15 @@
+# Table of Contents
+
+<details><summary>Click to expand</summary> <br>
+
+1. [Overview](#overview)
+1. [Background](#background)
+1. [Access Decision Edition Numbers](#access-decision-edition-numbers)
+1. [Related Information](#related-information)
+
+</details>
+
+
 # Executive Summary
 In the rapidly evolving digital landscape, cloud infrastructure has emerged as a cornerstone of modern business and technology strategies. Its importance cannot be overstated; cloud platforms provide the flexibility, scalability, and efficiency essential for businesses to thrive in a competitive market. However, as reliance on cloud environments grows, so does the complexity of managing and optimizing these systems. The challenge lies not just in utilizing cloud infrastructure, but in doing so efficiently and effectively to meet the dynamic needs of businesses.
 
