@@ -2,10 +2,14 @@
 
 <details><summary>Click to expand</summary> <br>
 
-1. [Overview](#overview)
-1. [Background](#background)
-1. [Access Decision Edition Numbers](#access-decision-edition-numbers)
-1. [Related Information](#related-information)
+1. [Executive Summary](#executive-summary)
+1. [Introduction](#introduction)
+1. [Current Trends in Cloud Computing](#Current-trends-in-cloud-computing)
+1. [Best Practices for Cloud Infrastructure Optimization](#best-practices-for-cloud-infrastructure-optimization)
+1. [Case Studies](#case-studies)
+1. [Challenges and Considerations](#challenges-and-considerations)
+1. [Conclusions](#conclusions)
+1. [References](#references)
 
 </details>
 
